@@ -1,0 +1,14 @@
+{
+  "name": "marhaba-server",
+  "version": "0.3.1",
+  "description": "Matchmaking + WebRTC signaling server for Marhaba random video chat",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --experimental-sqlite index.js",
+    "start:node23": "node index.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0",
+    "pg": "^8.13.0"
+  }
+}
