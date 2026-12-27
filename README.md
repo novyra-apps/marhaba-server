@@ -1,3 +1,5 @@
+> **هذا المستودع مهجور** — الكود الحالي للسيرفر موجود في `novyra-apps/merhaba-app` داخل `apps/server`.
+
 # Marhaba / Liqa signaling server
 
 Matchmaking and WebRTC signaling server for the random video chat app. It only relays small JSON
